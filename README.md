@@ -1,5 +1,7 @@
 # Resolution of Conjecture 7 (Ladas–Lugo–Palladino, 2012)
 
+[![unsolved-science PR #5026](https://img.shields.io/badge/unsolved--science-PR%20%235026-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5026)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20501-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
