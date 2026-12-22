@@ -1,6 +1,6 @@
 # Resolution of Conjecture 7 (Ladas–Lugo–Palladino, 2012)
 
-[![unsolved-science PR #5026](https://img.shields.io/badge/unsolved--science-PR%20%235026-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5026)
+[![unsolved-science PR #5026](https://img.shields.io/badge/unsolved--science-PR%20%235026-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5026) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543094.svg)](https://doi.org/10.5281/zenodo.25543094)
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -46,3 +46,9 @@ python verify_all.py
 ```
 
 Expected output ends with `ALL CHECKS PASSED`.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543094](https://doi.org/10.5281/zenodo.25543094)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543093](https://doi.org/10.5281/zenodo.25543093)
+- **Zenodo Record:** https://zenodo.org/record/25543094

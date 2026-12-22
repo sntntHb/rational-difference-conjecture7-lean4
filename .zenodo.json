@@ -1,0 +1,27 @@
+{
+  "title": "Existence of Unbounded Solutions for Conjecture 7 of Ladas, Lugo, and Palladino / Camouzis–Ladas Special Case #70 (Lean 4)",
+  "description": "<p>This work completely resolves Conjecture 7 (p. 315; Camouzis–Ladas 2007 Special Case #70) from G. Ladas, G. Lugo, and F. J. Palladino, <em>Open problems and conjectures on rational systems in three dimensions</em>, <em>Sarajevo Journal of Mathematics</em> 8(21), No. 2 (2012), pp. 311–321, DOI <code>10.5644/SJM.08.2.11</code> (<code>FORM-20501</code>). For the third-order rational difference equation z_(n+1) = (α + zₙ) / (Cz_(n−1) + z_(n−2)) with α, C &gt; 0 and nonnegative initial conditions yielding nonvanishing denominators, Conjecture 7 asks to prove that unbounded solutions exist in some parameter range—the last remaining of the 225 third-order special cases in Camouzis–Ladas (2007) whose boundedness character was open.</p><p>We prove constructively over any Archimedean linearly ordered field K (in particular ℝ or ℚ) that for every pair of positive parameters (α, C) in the open two-dimensional region C ≥ 12 and 0 &lt; αC⁴ ≤ 1/10000, there exist explicit strictly positive initial conditions z₀, z₁, z₂ &gt; 0 whose trajectory (zₙ) stays strictly positive for all n ≥ 0 (so every denominator Cz_(n+1) + zₙ is strictly positive) and is unbounded above: ∀ M ∈ K, ∃ n ∈ ℕ, zₙ &gt; M. In particular, <code>Conjecture7.conjecture7_exists_params</code> exhibits the explicit witness C = 12 and α = 1/300000000 in every Archimedean linearly ordered field K.</p><p>Verified in <code>Conjecture7Unbounded.lean</code> (2,466 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) formalization with zero custom axioms, accompanied by <code>verify_all.py</code> (static audit, Lean compilation and axiom check, and 120-digit <code>Decimal</code> trajectory verification). GitHub: https://github.com/sntntHb/rational-difference-conjecture7-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "rational difference equations",
+    "unbounded solutions",
+    "third-order difference equations",
+    "discrete dynamical systems",
+    "Camouzis-Ladas special cases"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5644/SJM.08.2.11",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
